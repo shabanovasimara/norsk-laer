@@ -55,3 +55,33 @@ kurslar (CRUD + şəkil yükləmə + sözlər), kateqoriyalar, mesajlar (oxundu/
 | POST | `/api/courses/:id/save`, `/enroll`, `/words/:wordId/learn` | user |
 | POST | `/api/contact` | public |
 | * | `/api/admin/courses`, `/api/users`, `/api/stats`, kateqoriya/FAQ/mesaj CRUD | admin |
+
+---
+
+## 📸 Layihənin ekran görüntüləri
+
+### 🏠 Ana səhifə
+![Ana səhifə](screenshots/home.png)
+
+### 📚 Kurslar və filtrləmə
+![Kurslar](screenshots/courses.png)
+
+### 🗂️ Söz kartları — Grid görünüşü
+![Grid görünüşü](screenshots/vocabulary-grid.png)
+
+### 📝 Söz kartları — List görünüşü
+![List görünüşü](screenshots/vocabulary-list.png)
+
+### 🔐 Qeydiyyat səhifəsi
+![Qeydiyyat](screenshots/register.png)
+
+### 📖 Şəxsi kolleksiya və irəliləyiş
+![Kolleksiyam](screenshots/collection.png)
+
+### 📊 Admin paneli
+![Admin paneli](screenshots/admin-dashboard.png)
+
+### 📱 Mobil görünüş
+<p align="center">
+  <img src="screenshots/mobile.png" width="300" alt="Mobil görünüş" />
+</p>
